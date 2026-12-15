@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东北强哥_东北强哥生活日记_东北强哥正能量分享</title>
+<meta name="description" content="东北强哥官方站点，聚焦东北 lifestyle 与烟火日常。分享东北强哥的走走看看、锅包肉与铁锅炖做法、暖心短句与家乡风物，传递实在又热乎的生活劲头。">
+<meta name="keywords" content="东北强哥,东北生活,东北美食,锅包肉,铁锅炖,东北风物,正能量分享">
+<meta name="author" content="东北强哥">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="东北强哥_东北强哥生活日记_东北强哥正能量分享">
+<meta property="og:description" content="东北强哥官方站点，分享东北烟火日常、家乡风物与暖心短句。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23c0392b'/%3E%3Ctext x='50' y='68' font-size='54' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E强%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#c0392b;
+  --brand-dark:#8e2419;
+  --brand-soft:#fdf1ee;
+  --ink:#241d1a;
+  --ink-2:#4a3f3a;
+  --muted:#7c6f68;
+  --line:#e8dcd5;
+  --bg:#fbf7f4;
+  --card:#ffffff;
+  --ok:#2f8f6a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,30,20,.09);
+  --shadow-sm:0 4px 14px rgba(60,30,20,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem);letter-spacing:.01em}
+h3{font-size:clamp(1.12rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand);
+  font-weight:700;margin-bottom:.6em;text-transform:uppercase;
+}
+.section-head p{color:var(--muted);margin:0}
+
+/* ===== 顶部条 ===== */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand));
+  color:#fff;font-size:.82rem;padding:.4rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar span{opacity:.92}
+
+/* ===== 导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(251,247,244,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:1.05rem;box-shadow:var(--shadow-sm);
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--muted);letter-spacing:.14em}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.5rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:transform .22s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* ===== 主视觉 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 88% -10%,rgba(192,57,43,.14),transparent 62%),
+    radial-gradient(700px 420px at 6% 110%,rgba(47,143,106,.12),transparent 60%),
+    var(--bg);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2.6rem,6vw,4.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.9rem,5vw,3.1rem);letter-spacing:.01em;margin-bottom:.5em;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero .lede{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-2);max-width:44ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;font-size:.82rem;font-weight:600;
+  background:var(--card);border:1px solid var(--line);color:var(--ink-2);
+  padding:.35rem .78rem;border-radius:999px;box-shadow:var(--shadow-sm);
+}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--brand);display:block}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(192,57,43,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 12px 26px rgba(192,57,43,.34)}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-figure{
+  position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;background:#eee;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1.2rem .9rem;
+  background:linear-gradient(transparent,rgba(35,20,16,.82));color:#fff;font-size:.86rem;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.4rem;
+}
+.hero-stats div{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.7rem .8rem;text-align:center;
+}
+.hero-stats strong{display:block;font-size:1.25rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.76rem;color:var(--muted)}
+
+/* ===== 通用卡片 ===== */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#dcc7be}
+
+/* ===== 关于 ===== */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:start}
+.about-photo{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:5px solid #fff}
+.about-photo img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.about-text h3{color:var(--brand-dark)}
+.quote{
+  border-left:4px solid var(--brand);background:var(--brand-soft);
+  padding:1rem 1.2rem;border-radius:0 14px 14px 0;color:var(--brand-dark);
+  font-weight:600;margin:1.2rem 0;
+}
+.fact-list{list-style:none;padding:0;display:grid;gap:.55rem;margin-top:1.2rem}
+.fact-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.fact-list li::before{
+  content:"";flex:0 0 auto;width:9px;height:9px;margin-top:.65rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+
+/* ===== 日常搜索与筛选 ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.72rem 1rem .72rem 2.6rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.95rem;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(192,57,43,.12)}
+.search-box::before{
+  content:"⌕";position:absolute;left:1rem;top:50%;transform:translateY(-50%);
+  font-size:1.15rem;color:var(--muted);
+}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.85rem;color:var(--muted);margin:-.6rem 0 1.2rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(275px,1fr));gap:1.2rem}
+.post{display:flex;flex-direction:column;overflow:hidden}
+.post figure{margin:0;position:relative;overflow:hidden}
+.post figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s}
+.post:hover figure img{transform:scale(1.06)}
+.post .cat{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(255,255,255,.94);color:var(--brand-dark);
+  font-size:.74rem;font-weight:700;padding:.22rem .62rem;border-radius:999px;letter-spacing:.04em;
+}
+.post-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.post-body h3{font-size:1.05rem;margin-bottom:.45em}
+.post-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9em;flex:1}
+.post-meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);margin-bottom:.7rem}
+.post-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.83rem;font-weight:600;padding:.4rem .8rem;border-radius:999px;
+  cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act[aria-pressed="true"],.act.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 0;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* ===== 家乡风物 ===== */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.feature{padding:1.4rem 1.35rem;display:flex;flex-direction:column;gap:.4rem}
+.feature .ico{
+  width:48px;height:48px;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.3rem;font-weight:800;margin-bottom:.35rem;
+}
+.feature p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* ===== 数字 ===== */
+.stats-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:clamp(18px,3vw,28px);padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.4rem;
+  box-shadow:var(--shadow);
+}
+.stats-band div{text-align:center}
+.stats-band strong{display:block;font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:.01em}
+.stats-band span{font-size:.86rem;opacity:.88}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.8rem;max-width:880px}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  box-shadow:var(--shadow-sm);
+}
+details[open]{border-color:var(--brand);background:#fffaf8}
+summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.3rem;color:var(--brand);transition:transform .2s;line-height:1}
+details[open] summary::after{transform:rotate(45deg)}
+details p{font-size:.93rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* ===== 订阅 / 投稿 ===== */
+.cta{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,2.6rem);
+  align-items:center;background:var(--card);border:1px solid var(--line);
+  border-radius:clamp(18px,3vw,26px);padding:clamp(1.6rem,4vw,2.8rem);box-shadow:var(--shadow);
+}
+.cta h2{margin-bottom:.4em}
+.cta p{color:var(--ink-2)}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.cta-form input{
+  flex:1 1 200px;padding:.75rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.cta-form input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(192,57,43,.12)}
+.cta-note{font-size:.8rem;color:var(--muted);margin-top:.7rem}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#241d1a;color:#e7ddd7;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;letter-spacing:.06em;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.87rem;color:#c7b8b0}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:.42rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#a79790;
+}
+
+/* ===== 浮动控件 ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(192,57,43,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#241d1a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.cta{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .nav-toggle{display:inline-flex}
+  .nav-links{
+    position:absolute;left:4vw;right:4vw;top:100%;margin-top:.4rem;
+    flex-direction:column;align-items:stretch;background:var(--card);
+    border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);
+    padding:.6rem;display:none;gap:.15rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem;border-radius:10px}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  .topbar .wrap{font-size:.76rem;justify-content:center;text-align:center}
+  .footer-grid{grid-template-columns:1fr}
+  .stats-band{gap:1rem}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;gap:.5rem}
+  .hero-stats div{display:flex;justify-content:space-between;align-items:center;text-align:left}
+  .cards{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>东北强哥 · 山西风物与热乎日常</span>
+    <span>更新至 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="东北强哥 首页">
+      <span class="mark" aria-hidden="true">强</span>
+      <span>东北强哥<small>QIANGG E · SHANXI</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于强哥</a></li>
+        <li><a href="#diary">日常记录</a></li>
+        <li><a href="#local">家乡风物</a></li>
+        <li><a href="#numbers">数字看板</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">一起参与</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">东北强哥，把<em>热乎日子</em>过成看得见的日常</h1>
+        <p class="lede">我是东北强哥，一个在北方城市街巷里长大的普通人。这里没有滤镜里的精致生活，只有面案上的面粉、灶台边的一锅炖菜、以及和街坊邻居说不完的家常。</p>
+        <div class="hero-badges">
+          <span class="badge"><i></i>真实生活记录</span>
+          <span class="badge"><i></i>家常菜谱拆解</span>
+          <span class="badge"><i></i>北方风物走访</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#diary">看看最近的日常</a>
+          <a class="btn btn-ghost" href="#about">先认识一下强哥</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>年街头记录</span></div>
+          <div><strong>486</strong><span>道家常做法</span></div>
+          <div><strong>3.2万</strong><span>位同行伙伴</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1200&q=70" alt="东北强哥在厨房灶台前为家人准备一锅热气腾腾的家常炖菜" loading="eager" width="1200" height="900">
+        <figcaption>灶火正旺，锅盖一掀，热气先上脸——这就是东北强哥最熟悉的开工方式。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="aboutTitle">关于东北强哥：一个把日子过扎实的人</h2>
+        <p>东北强哥不是网红式的名字，它更像街坊喊出来的一句称呼。时间久了，这个称呼也就成了我讲生活的署名。</p>
+      </div>
+      <div class="about-grid">
+        <figure class="about-photo">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=70" alt="东北强哥的厨房案台，摆着新鲜蔬菜和正在揉制的面团" loading="lazy" width="800" height="1067">
+        </figure>
+        <div class="about-text">
+          <h3>从灶台边开始的生活课</h3>
+          <p>东北强哥最早学会的一件事，是看火候。火大了锅底糊，火小了不出香，这门手艺没有人写在纸上，全靠姥姥在旁边一句一句地提醒。后来走街串巷做小买卖，把菜市场的脾气、面案师傅的手速、冬储菜的分量都记了下来，才有了现在这些能落到锅里的方法。</p>
+          <p>这份记录里不追求复杂。一道白菜炖粉条要讲清白菜什么时候下、粉条为什么提前泡；一次走访要讲清摊主几点出摊、哪一口最实惠。东北强哥相信，越是普通的日常，越值得被认真地写下来。</p>
+          <p>这些年，东北强哥把散落在街巷里的吃法、做法和小窍门整理成册，也把遇到的人情故事留在栏目里。有人照着做了第一次锅包肉，有人靠一碗酸菜汤过了整个冬天，这些回信构成了我继续更新的动力。</p>
+          <blockquote class="quote">“菜要热，话要实，日子要一天一天往前推。” — 东北强哥</blockquote>
+          <ul class="fact-list">
+            <li>长期走访北方街巷，记录时令吃法与摊贩手艺，注重可复制的步骤。</li>
+            <li>菜谱以小份量、家常锅具为前提，不使用罕见食材与特殊设备。</li>
+            <li>内容坚持原创，拍摄现场保留手写记录，所有做法至少亲自试做三次。</li>
+            <li>热心公益灶台，冬季为社区老人提供热汤堂食，已连续组织九个年头。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 日常记录 -->
+  <section class="section" id="diary" aria-labelledby="diaryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Daily Notes</span>
+        <h2 id="diaryTitle">东北强哥的日常记录：从一锅菜到一条街</h2>
+        <p>以下内容按主题分类整理，可用搜索与标签快速定位。每一篇都来自真实的灶台与案头，写法保留了现场的口吻。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="postSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索日常记录</label>
+          <input id="postSearch" type="search" placeholder="搜索菜谱、街巷或节气关键词…" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="主题标签筛选">
+          <button class="tag" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="菜谱" aria-pressed="false">菜谱</button>
+          <button class="tag" data-tag="街巷" aria-pressed="false">街巷</button>
+          <button class="tag" data-tag="节气" aria-pressed="false">节气</button>
+          <button class="tag" data-tag="人物" aria-pressed="false">人物</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 条记录</p>
+
+      <div class="cards" id="postList">
+
+        <article class="card post" data-tag="菜谱" data-title="锅包肉外酥里嫩的三个关键步骤">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=70" alt="盛在白色盘子里的金黄锅包肉，糖醋汁均匀挂浆" loading="lazy" width="800" height="500">
+            <span class="cat">菜谱</span>
+          </figure>
+          <div class="post-body">
+            <h3>锅包肉外酥里嫩的三个关键步骤</h3>
+            <p>东北强哥把这道菜拆成挂糊、下锅、淋汁三关。面糊用土豆淀粉加少量清水调到能缓慢流下，肉片提前用盐和料酒抓匀腌十分钟；油温六成热下锅，定型后捞出复炸十秒，色泽才会金黄不回软。</p>
+            <div class="post-meta"><span>2026-11-28</span><span>·</span><span>阅读 4.2k</span></div>
+            <div class="post-actions">
+              <button class="act like" type="button" aria-pressed="false" data-likes="128">赞 <b>128</b></button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy" type="button" data-link="https://example.com/qiangge/guobaorou">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post" data-tag="菜谱" data-title="铁锅炖的灵魂火候与配菜顺序">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=70" alt="铁锅炖菜中翻滚的汤汁与配菜，热气升腾" loading="lazy" width="800" height="500">
+            <span class="cat">菜谱</span>
+          </figure>
+          <div class="post-body">
+            <h3>铁锅炖的灵魂火候与配菜顺序</h3>
+            <p>铁锅炖讲的是层层叠叠的耐心。先煸五花肉逼出油，再下葱姜大料，贴饼子要等汤大火滚开才沿锅边贴。耐炖的土豆、豆角先入，叶菜和粉丝最后十分钟才放，汤收得刚刚好。</p>
+            <div class="post-meta"><span>2026-11-19</span><span>·</span><span>阅读 3.7k</span></div>
+            <div class="post-actions">
+              <button class="act like" type="button" aria-pressed="false" data-likes="96">赞 <b>96</b></button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy" type="button" data-link="https://example.com/qiangge/tieguodun">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post" data-tag="街巷" data-title="清早六点的早市：豆腐脑摊前的十分钟">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=70" alt="清晨街边摊位上升起的热气与正在忙碌的摊主" loading="lazy" width="800" height="500">
+            <span class="cat">街巷</span>
+          </figure>
+          <div class="post-body">
+            <h3>清早六点的早市：豆腐脑摊前的十分钟</h3>
+            <p>摊主老赵每天五点四十开火，豆花点得绵密，卤子偏咸香。东北强哥蹲在摊位边记下配料顺序，也记下那句他常说的话：东西要热，人才能踏实。这类街巷观察，是东北强哥一直保留的习惯。</p>
+            <div class="post-meta"><span>2026-11-11</span><span>·</span><span>阅读 2.9k</span></div>
+            <div class="post-actions">
+              <button class="act like" type="button" aria-pressed="false" data-likes="214">赞 <b>214</b></button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy" type="button" data-link="https://example.com/qiangge/zaoshi">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post" data-tag="节气" data-title="立冬之后，院子里的酸菜缸该开盖了">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=70" alt="北方院落里整齐摆放的冬季腌菜坛与新鲜白菜" loading="lazy" width="800" height="500">
+            <span class="cat">节气</span>
+          </figure>
+          <div class="post-body">
+            <h3>立冬之后，院子里的酸菜缸该开盖了</h3>
+            <p>腌到第三十天，酸味刚好，白菜梗透亮。东北强哥每年这个时候都要开缸尝一口，判断是不是可以下锅炖了。节气不是抽象的概念，它是酸菜的酸度、萝卜的甜度和手心的温度。</p>
+            <div class="post-meta"><span>2026-11-07</span><span>·</span><span>阅读 5.1k</span></div>
+            <div class="post-actions">
+              <button class="act like" type="button" aria-pressed="false" data-likes="331">赞 <b>331</b></button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy" type="button" data-link="https://example.com/qiangge/suancai">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post" data-tag="人物" data-title="面案师傅老周：揉了三十年面，手掌比秤准">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=70" alt="面案师傅双手揉制面团的特写，案板上洒着白面粉" loading="lazy" width="800" height="500">
+            <span class="cat">人物</span>
+          </figure>
+          <div class="post-body">
+            <h3>面案师傅老周：揉了三十年面，手掌比秤准</h3>
+            <p>老周不看秤，抓起面团一掂就知道几两。他讲和面要走心的三分钟，讲醒面的湿度，也讲一个手艺人怎么在街边留住回头客。东北强哥在他店里坐了两个下午，把这些话一句句记了下来。</p>
+            <div class="post-meta"><span>2026-10-26</span><span>·</span><span>阅读 3.4k</span></div>
+            <div class="post-actions">
+              <button class="act like" type="button" aria-pressed="false" data-likes="187">赞 <b>187</b></button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy" type="button" data-link="https://example.com/qiangge/laozhou">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post" data-tag="菜谱" data-title="白菜炖粉条：冬天最省事的一锅热乎">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?auto=format&fit=crop&w=800&q=70" alt="冒着热气的白菜粉条炖菜盛在粗陶碗中" loading="lazy" width="800" height="500">
+            <span class="cat">菜谱</span>
+          </figure>
+          <div class="post-body">
+            <h3>白菜炖粉条：冬天最省事的一锅热乎</h3>
+            <p>这道菜的关键在顺序。白菜帮先下锅炒出水分，再放菜叶，粉条提前用温水泡软并在最后十分钟入锅。东北强哥常做给忙了一天的家人，一碗下去，从胃里一直暖到手指尖。</p>
+            <div class="post-meta"><span>2026-10-15</span><span>·</span><span>阅读 6.0k</span></div>
+            <div class="post-actions">
+              <button class="act like" type="button" aria-pressed="false" data-likes="402">赞 <b>402</b></button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy" type="button" data-link="https://example.com/qiangge/baicai">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 家乡风物 -->
+  <section class="section" id="local" aria-labelledby="localTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Local Scenery</span>
+        <h2 id="localTitle">家乡风物：东北强哥哥镜头里的四条街巷</h2>
+        <p>东北强哥把常走的几条街巷按特征整理成四张名片。它们共同决定了这座城市的味道，也构成了我写作时最可靠的背景。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="card feature">
+          <span class="ico" aria-hidden="true">面</span>
+          <h3>面食一条街</h3>
+          <p>整条街不到三百米，面粉香从这头飘到那头。东北强哥常去的两家老店，一家做手擀面，一家专攻糖饼。师傅们凌晨三点开始和面，动作利索得像在打拍子，早起的人们端着碗站在门口等第一锅出锅。</p>
+        </div>
+        <div class="card feature">
+          <span class="ico" aria-hidden="true">菜</span>
+          <h3>早市与菜摊</h3>
+          <p>早市是一天的开场白。卖大葱的把葱白码得整齐，卖猪肉的老师傅一刀下去分毫不差。东北强哥买菜的秘诀是跟着节奏走：先看价格牌，再看摊位前排队的人多不多，最后看一眼筐底的新鲜度。</p>
+        </div>
+        <div class="card feature">
+          <span class="ico" aria-hidden="true">火</span>
+          <h3>夜里的烧烤摊</h3>
+          <p>入夜之后，炭火一旺，整条街都活了起来。东北强哥喜欢坐在铁皮桌旁边，看师傅翻串的手法：什么时候刷油、什么时候撒料、什么时候离火。一顿烧烤吃的是味道，也是几个人坐一起的热闹。</p>
+        </div>
+        <div class="card feature">
+          <span class="ico" aria-hidden="true">院</span>
+          <h3>老院子与酸菜缸</h3>
+          <p>老院子里总有一口缸，冬天压着石头，夏天靠着墙。东北强哥每年帮邻居抬缸、换水、撇沫子，记住每一块石头的重量。这些琐碎的活计，构成了最实在的季节感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数字看板 -->
+  <section class="section" id="numbers" aria-labelledby="numbersTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Data Board</span>
+        <h2 id="numbersTitle">数字看板：东北强哥这一年的记录量</h2>
+        <p>这些数字来自每一次下厨、每一次走访与每一次回信，用来提醒我内容的分量，也用来记录同行的伙伴。</p>
+      </div>
+      <div class="stats-band">
+        <div><strong>486</strong><span>篇家常菜谱</span></div>
+        <div><strong>112</strong><span>次街巷走访</span></div>
+        <div><strong>3.2万</strong><span>位同行伙伴</span></div>
+        <div><strong>9</strong><span>年社区公益灶台</span></div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--muted);font-size:.92rem">东北强哥更看重的是另一组数字：一篇菜谱平均会被反复翻开四次以上，一条街巷记录的平均停留时间超过两分钟。这说明读的人真的在做、在走，而不是只划过一眼。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问答：关于东北强哥与这些做法</h2>
+        <p>把被问得最多的几个问题集中在这里，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>东北强哥的菜谱适合厨房新手吗？</summary>
+          <p>适合。东北强哥在写做法时默认读者没有专业设备，普通燃气灶和平底锅就能完成。步骤会写清火候的直观判断方式，比如“油面开始有细密波纹”“汤汁能挂住锅铲”，避免只写温度与时间。</p>
+        </details>
+        <details>
+          <summary>为什么东北强哥的内容里总有街巷走访？</summary>
+          <p>因为味道不只发生在厨房。早餐摊、菜市场、老院子里的细节，决定了食材的价格、新鲜度和人们的习惯。东北强哥把这些背景写进去，菜谱才不只是一张配料表，读起来也更有画面感。</p>
+        </details>
+        <details>
+          <summary>稿件里的做法能否商用或转载？</summary>
+          <p>个人学习与家庭使用完全欢迎。如需转载或用于商业场合，请保留出处并提前与东北强哥取得联系。街巷人物的影像涉及肖像，请勿擅自使用；涉及摊主讲述的段落，请尊重原意。</p>
+        </details>
+        <details>
+          <summary>怎么向东北强哥投稿或提供线索？</summary>
+          <p>页面底部的投稿入口支持提交文字线索、图片与视频链接。东北强哥会在一周内查看并回复，合适的选题会安排实地走访或在日常记录中呈现。投稿时请注明地点与大致时间，方便核实。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 参与 -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">和东北强哥一起，把身边的热乎事记下来</h2>
+          <p>如果哪条街巷、哪道家常菜、哪位手艺人让你印象深刻，欢迎把线索留在这里。东北强哥会挑选值得记录的选题实地走访，也会把故事写进日常栏目。</p>
+          <form class="cta-form" id="joinForm" novalidate>
+            <label for="joinEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">邮箱</label>
+            <input id="joinEmail" type="email" placeholder="留下你的邮箱，接收每周更新" required>
+            <button class="btn btn-primary" type="submit">提交线索</button>
+          </form>
+          <p class="cta-note" id="formNote">提交后即视为同意用于选题联络，东北强哥不会向第三方提供你的信息。</p>
+        </div>
+        <figure style="margin:0;border-radius:16px;overflow:hidden;box-shadow:var(--shadow-sm)">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="居民围坐在一起吃饭聊天的温暖场景" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>东北强哥</h4>
+        <p>记录北方街巷里的日常烟火：一锅热菜、一条老街、几位手艺人。东北强哥坚持亲自试做、实地走访，把能落地的做法写给每一位愿意好好吃饭的人。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">关于强哥</a></li>
+          <li><a href="#diary">日常记录</a></li>
+          <li><a href="#local">家乡风物</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#diary">锅包肉做法</a></li>
+          <li><a href="#diary">铁锅炖火候</a></li>
+          <li><a href="#diary">白菜炖粉条</a></li>
+          <li><a href="#local">街巷走访</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li>内容更新：每周三、周日</li>
+          <li>合作与投稿：见页面底部入口</li>
+          <li>版权声明：转载请注明出处</li>
+          <li>页面更新于 2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 东北强哥 · 保留所有权利</span>
+      <span>真实记录 · 认真生活 · 好好吃饭</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 搜索 + 标签筛选
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+  var searchInput = document.getElementById('postSearch');
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag'));
+  var resultNote = document.getElementById('resultNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    posts.forEach(function(p){
+      var tagOk = activeTag === 'all' || p.getAttribute('data-tag') === activeTag;
+      var text = (p.getAttribute('data-title') + ' ' + p.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      p.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultNote.textContent = shown ? ('共 ' + shown + ' 条记录') : '没有找到匹配的记录，换个关键词试试，比如“锅包肉”或“早市”。';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagButtons.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var num = parseInt(btn.getAttribute('data-likes'), 10);
+      num = liked ? num - 1 : num + 1;
+      btn.setAttribute('data-likes', String(num));
+      btn.setAttribute('aria-pressed', liked ? 'false' : 'true');
+      btn.classList.toggle('liked', !liked);
+      btn.querySelector('b').textContent = num;
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏，随时回来查看');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done, function(){ fallbackCopy(link, done); });
+      } else {
+        fallbackCopy(link, done);
+      }
+    });
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  // 表单
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  var formNote = document.getElementById('formNote');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = joinEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      formNote.textContent = '请填写一个有效的邮箱地址，方便东北强哥和你联系。';
+      joinEmail.focus();
+      return;
+    }
+    formNote.textContent = '已收到，你的线索已进入选题池，东北强哥会尽快查看。';
+    joinForm.reset();
+    showToast('提交成功，感谢你的线索');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/qiangge/#website",
+      "url":"https://example.com/qiangge/",
+      "name":"东北强哥",
+      "description":"东北强哥官方站点，分享东北生活日常、家常菜做法与家乡风物记录。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/qiangge/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Person",
+      "@id":"https://example.com/qiangge/#person",
+      "name":"东北强哥",
+      "jobTitle":"生活记录者",
+      "description":"东北强哥，长期记录北方街巷的烟火日常与家常做法，倡导真实、热乎、扎实的生活方式。",
+      "knowsAbout":["东北生活","家常菜谱","锅包肉","铁锅炖","街巷走访"],
+      "image":"https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=70"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"东北强哥的菜谱适合厨房新手吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"适合。东北强哥的做法默认使用普通燃气灶和平底锅，步骤写清火候的直观判断方式，便于新手掌握。"}
+        },
+        {
+          "@type":"Question",
+          "name":"为什么东北强哥的内容里总有街巷走访？",
+          "acceptedAnswer":{"@type":"Answer","text":"因为味道与街巷生活密不可分，摊贩与手艺人决定了食材价格、新鲜度与人们的习惯，这些背景让菜谱更有画面感。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
