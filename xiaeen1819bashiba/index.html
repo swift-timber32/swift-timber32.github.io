@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>丅een1819_青年潮流服饰品牌_1819青年生活方式</title>
+<meta name="description" content="丅een1819是面向18至19岁青年的潮流服饰与生活方式品牌，提供风格穿搭、城市活动与青年社区内容，看见年轻一代的审美与态度。">
+<meta name="keywords" content="丅een1819,青年潮流服饰,1819青年生活方式,年轻穿搭品牌">
+<link rel="canonical" href="https://www.teen1819.example/">
+<meta property="og:title" content="丅een1819_青年潮流服饰品牌_1819青年生活方式">
+<meta property="og:description" content="丅een1819是面向18至19岁青年的潮流服饰与生活方式品牌，提供风格穿搭、城市活动与青年社区内容。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f4bd6;
+  --brand-dark:#1d2f96;
+  --accent:#ff6a3d;
+  --accent-soft:#ffe6dd;
+  --ink:#161a2b;
+  --ink-2:#3d4560;
+  --line:#dfe3f0;
+  --bg:#f7f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,47,150,.10);
+  --shadow-sm:0 4px 14px rgba(29,47,150,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.7;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:.72em 1.5em;border-radius:999px;border:none;
+  font-size:.95rem;font-weight:600;cursor:pointer;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border:1.5px solid var(--brand)}
+.btn-ghost:hover{background:var(--brand);color:#fff}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:#e8572c;transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,248,253,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:9px;
+}
+.logo .dot{
+  width:11px;height:11px;border-radius:50%;
+  background:var(--accent);display:inline-block;
+}
+.nav-desktop{display:flex;gap:4px;align-items:center}
+.nav-desktop a{
+  padding:.45em .8em;border-radius:8px;font-size:.94rem;color:var(--ink-2);
+  transition:background .18s,color .18s;font-weight:500;
+}
+.nav-desktop a:hover{background:var(--accent-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-mobile{display:none;flex-direction:column;gap:2px;padding:8px 20px 18px;border-top:1px solid var(--line);background:#fff}
+.nav-mobile a{padding:.7em .4em;border-radius:8px;color:var(--ink-2);font-weight:500}
+.nav-mobile a:hover{background:var(--accent-soft);color:var(--brand-dark)}
+.nav-mobile.open{display:flex}
+@media(max-width:900px){
+  .nav-desktop{display:none}
+  .nav-toggle{display:flex}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#eef1ff 0%,#fdf3ee 100%);
+  padding:clamp(48px,7vw,96px) 0 clamp(56px,7vw,92px);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero-tag{
+  display:inline-block;background:#fff;color:var(--brand);
+  border:1px solid var(--line);padding:.35em .95em;border-radius:999px;
+  font-size:.82rem;font-weight:600;margin-bottom:18px;letter-spacing:.04em;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3.15rem);line-height:1.25;font-weight:800;
+  letter-spacing:-.01em;margin-bottom:18px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:4px;height:8px;
+  background:var(--accent-soft);z-index:-1;border-radius:4px;
+}
+.hero p{color:var(--ink-2);font-size:clamp(.98rem,1.4vw,1.1rem);max-width:34em;margin-bottom:28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3.4;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;
+  padding:12px 18px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center;
+}
+.hero-badge strong{display:block;font-size:1.3rem;color:var(--brand);line-height:1.2}
+.hero-badge small{color:var(--ink-2);font-size:.76rem}
+@media(max-width:860px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-figure img{aspect-ratio:16/10}
+}
+
+/* ---------- section base ---------- */
+section{padding:clamp(48px,6vw,84px) 0}
+.sec-head{max-width:720px;margin-bottom:clamp(26px,3.4vw,44px)}
+.sec-eye{
+  font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--accent);
+  text-transform:uppercase;margin-bottom:10px;
+}
+.sec-head h2{
+  font-size:clamp(1.45rem,2.9vw,2.1rem);font-weight:800;line-height:1.3;margin-bottom:12px;
+  letter-spacing:-.01em;
+}
+.sec-head p{color:var(--ink-2);font-size:1rem}
+
+/* ---------- about / stats ---------- */
+.about{background:#fff}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.about-text h2{font-size:clamp(1.4rem,2.7vw,2rem);margin-bottom:16px;font-weight:800;line-height:1.32}
+.about-text p{color:var(--ink-2);margin-bottom:14px}
+.about-points{display:grid;gap:12px;margin-top:22px}
+.about-points li{display:flex;gap:10px;align-items:flex-start;color:var(--ink-2);font-size:.96rem}
+.about-points li::before{
+  content:"●";color:var(--accent);font-size:.62rem;line-height:2.1;flex:none;
+}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:clamp(30px,4vw,46px)}
+.stat{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 16px;text-align:center;transition:transform .2s,box-shadow .2s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+.stat b{display:block;font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand);font-weight:800;line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+@media(max-width:860px){
+  .about-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+
+/* ---------- filter chips ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{
+  background:#fff;border:1.5px solid var(--line);color:var(--ink-2);
+  padding:.5em 1.15em;border-radius:999px;cursor:pointer;font-size:.9rem;
+  font-family:inherit;font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- product grid ---------- */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d2f0}
+.card-figure{position:relative;overflow:hidden;aspect-ratio:4/3;background:var(--bg)}
+.card-figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-figure img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);
+  color:var(--brand);font-size:.75rem;font-weight:700;padding:.26em .8em;border-radius:999px;
+}
+.card-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body h3{font-size:1.08rem;font-weight:700;line-height:1.4}
+.card-body p{color:var(--ink-2);font-size:.9rem;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px}
+.price{font-weight:800;color:var(--accent);font-size:1.05rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;background:var(--bg);
+  border:1px solid var(--line);border-radius:999px;padding:.4em .9em;cursor:pointer;
+  font-size:.84rem;color:var(--ink-2);font-family:inherit;font-weight:600;
+  transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#d94b1f}
+.like-btn .ico{font-size:.95rem;line-height:1}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);padding:48px 16px;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+
+/* ---------- story / timeline ---------- */
+.story{background:#fff}
+.timeline{display:grid;gap:18px;margin-top:8px}
+.tl-item{
+  display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:start;
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;transition:border-color .2s,transform .2s;
+}
+.tl-item:hover{border-color:#c9d2f0;transform:translateX(4px)}
+.tl-year{font-weight:800;color:var(--brand);font-size:1.12rem}
+.tl-item h3{font-size:1.02rem;margin-bottom:6px}
+.tl-item p{color:var(--ink-2);font-size:.92rem}
+@media(max-width:560px){
+  .tl-item{grid-template-columns:1fr;gap:6px}
+}
+
+/* ---------- guide / article cards ---------- */
+.guide{background:linear-gradient(180deg,#f7f8fd,#eef1ff)}
+.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px)}
+.article{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:24px 22px;display:flex;flex-direction:column;gap:12px;
+  transition:transform .2s,box-shadow .2s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+.article .kicker{font-size:.76rem;font-weight:700;letter-spacing:.1em;color:var(--accent)}
+.article h3{font-size:1.05rem;line-height:1.45}
+.article p{color:var(--ink-2);font-size:.9rem;flex:1}
+.article .link{font-weight:700;color:var(--brand);font-size:.9rem;display:inline-flex;gap:6px;align-items:center}
+.article .link:hover{text-decoration:underline}
+@media(max-width:960px){.guide-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.guide-grid{grid-template-columns:1fr}}
+
+/* ---------- community / comments ---------- */
+.community{background:#fff}
+.comm-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,48px);align-items:start}
+.comm-list{display:grid;gap:14px}
+.comment{
+  background:var(--bg);border:1px solid var(--line);border-radius:14px;
+  padding:16px 18px;
+}
+.comment-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.avatar{
+  width:36px;height:36px;border-radius:50%;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-size:.82rem;font-weight:700;display:flex;align-items:center;justify-content:center;
+}
+.comment-head b{font-size:.9rem}
+.comment-head span{color:var(--ink-2);font-size:.78rem;margin-left:auto}
+.comment p{color:var(--ink-2);font-size:.9rem}
+.comment-more{display:none;margin-top:8px;color:var(--ink-2);font-size:.9rem}
+.comment-more.open{display:block}
+.expand-btn{
+  background:none;border:none;color:var(--brand);font-weight:700;font-size:.84rem;
+  cursor:pointer;padding:.3em 0;font-family:inherit;
+}
+.expand-btn:hover{text-decoration:underline}
+.comm-side{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 22px;display:grid;gap:14px;
+}
+.comm-side h3{font-size:1.1rem}
+.comm-side p{color:var(--ink-2);font-size:.92rem}
+.share-row{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:860px){.comm-grid{grid-template-columns:1fr}}
+
+/* ---------- faq ---------- */
+.faq{background:#fff}
+.faq-list{display:grid;gap:12px;max-width:860px}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--bg);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:18px 20px;font-size:1rem;font-weight:700;cursor:pointer;color:var(--ink);
+  display:flex;justify-content:space-between;gap:16px;align-items:center;
+}
+.faq-q .plus{font-size:1.2rem;color:var(--brand);transition:transform .2s;flex:none;line-height:1}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 20px 18px;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* ---------- subscribe / footer ---------- */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand) 0%,#3c56d8 55%,#5a5be0 100%);
+  color:#fff;
+}
+.subscribe-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,52px);align-items:center}
+.subscribe h2{font-size:clamp(1.4rem,2.8vw,2rem);margin-bottom:12px;font-weight:800}
+.subscribe p{opacity:.9;font-size:.98rem;max-width:32em}
+.sub-form{display:flex;gap:10px;background:rgba(255,255,255,.14);padding:8px;border-radius:999px;flex-wrap:wrap}
+.sub-form input{
+  flex:1;min-width:160px;background:#fff;border:none;border-radius:999px;
+  padding:.8em 1.2em;font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.sub-form input:focus{outline:3px solid var(--accent);outline-offset:2px}
+.sub-form button{flex:none}
+.sub-note{margin-top:12px;font-size:.8rem;opacity:.8}
+@media(max-width:860px){.subscribe-inner{grid-template-columns:1fr}}
+
+.site-footer{background:#12162a;color:#c4c9de;padding:clamp(40px,5vw,64px) 0 28px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px)}
+.footer-grid h4{color:#fff;font-size:.95rem;margin-bottom:14px;font-weight:700}
+.footer-grid p{font-size:.88rem;line-height:1.8}
+.footer-grid li{margin-bottom:9px}
+.footer-grid a{font-size:.88rem;color:#c4c9de;transition:color .18s}
+.footer-grid a:hover{color:#fff}
+.footer-logo{font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.footer-logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.footer-bottom{
+  border-top:1px solid #262c46;margin-top:34px;padding-top:20px;
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
+  font-size:.8rem;color:#8b93b2;
+}
+@media(max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* ---------- toast & back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:#fff;padding:.7em 1.4em;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:all .25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="丅een1819 首页"><span class="dot" aria-hidden="true"></span>丅een1819</a>
+    <nav class="nav-desktop" aria-label="主导航">
+      <a href="#about">品牌故事</a>
+      <a href="#styles">风格系列</a>
+      <a href="#story">成长节点</a>
+      <a href="#guide">穿搭指南</a>
+      <a href="#community">青年社区</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navMobile">
+      <span aria-hidden="true"></span>
+    </button>
+  </div>
+  <nav class="nav-mobile" id="navMobile" aria-label="移动端导航">
+    <a href="#about">品牌故事</a>
+    <a href="#styles">风格系列</a>
+    <a href="#story">成长节点</a>
+    <a href="#guide">穿搭指南</a>
+    <a href="#community">青年社区</a>
+    <a href="#faq">常见问题</a>
+    <a href="#subscribe">订阅动态</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">18—19 岁 · 青年潮流生活品牌</span>
+        <h1>丅een1819：把<em>十八九岁</em>的锐气穿在身上</h1>
+        <p>丅een1819 面向正在成年门口试探的年轻人，以城市日常为灵感，做耐穿、好看、有表达力的潮流服饰与生活方式内容。我们不定义青春，只提供一种更自在的打开方式。</p>
+        <div class="hero-actions">
+          <a href="#styles" class="btn btn-primary">查看风格系列</a>
+          <a href="#guide" class="btn btn-ghost">阅读穿搭指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=70" alt="丅een1819 青年在城市街头穿着潮流外套的日常造型" loading="eager">
+        <div class="hero-badge">
+          <strong>1819</strong>
+          <small>青年风格<br>样本计划</small>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=880&q=70" alt="丅een1819 服饰陈列与青年日常穿搭场景" loading="lazy">
+        </figure>
+        <div class="about-text">
+          <p class="sec-eye">Brand Story</p>
+          <h2>从一件基础卫衣开始，认识丅een1819</h2>
+          <p>丅een1819 起步于一间不足三十平方米的城市小工作室。最初只是几位刚满十八岁的设计爱好者，把对街头、校园与通勤的观察画成草图，做出第一件让自己愿意反复穿的基础卫衣。</p>
+          <p>如今，丅een1819 已经形成外套、卫衣、针织、裤装与配饰的完整系列，但判断标准没变：一件衣服要能在教室、地铁、球场和深夜便利店之间自由切换，才算合格。</p>
+          <ul class="about-points">
+            <li>以 18—19 岁青年的真实生活半径作为设计起点，拒绝脱离日常的概念堆叠。</li>
+            <li>面料与版型优先，强调耐洗、耐穿与可反复搭配，让潮流落回生活。</li>
+            <li>持续记录青年审美变化，用内容与社区陪伴一代人完成自我表达。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>2019</b><span>品牌首季发布</span></div>
+        <div class="stat"><b>36</b><span>城市合作青年空间</span></div>
+        <div class="stat"><b>120+</b><span>在售风格单品</span></div>
+        <div class="stat"><b>8.6万</b><span>青年社区成员</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STYLES -->
+  <section id="styles">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-eye">Style Series</p>
+        <h2>丅een1819 风格系列</h2>
+        <p>按场景切换你的青年风格。点击标签筛选，看看哪一组更接近你现在的状态。每件单品都经过真实穿着测试，适合日常高频使用。</p>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="风格标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="campus" type="button">校园日常</button>
+        <button class="chip" data-filter="street" type="button">街头运动</button>
+        <button class="chip" data-filter="city" type="button">城市通勤</button>
+        <button class="chip" data-filter="date" type="button">周末约会</button>
+      </div>
+
+      <div class="grid" id="styleGrid">
+        <article class="card" data-cat="campus">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=760&q=70" alt="丅een1819 校园日常系列宽松连帽卫衣造型" loading="lazy">
+            <span class="card-tag">校园日常</span>
+          </div>
+          <div class="card-body">
+            <h3>宽松连帽卫衣 · 晨课系列</h3>
+            <p>380g 加厚棉质面料，落肩版型留出叠穿空间，早八出门套上就能走，适合教室与图书馆之间的来回。</p>
+            <div class="card-foot">
+              <span class="price">¥269</span>
+              <button class="like-btn" type="button" data-like><span class="ico" aria-hidden="true">♡</span><span class="count">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?auto=format&fit=crop&w=760&q=70" alt="丅een1819 街头运动系列工装夹克与球鞋造型" loading="lazy">
+            <span class="card-tag">街头运动</span>
+          </div>
+          <div class="card-body">
+            <h3>拼接工装夹克 · 球场边</h3>
+            <p>耐磨斜纹布拼接网眼里布，口袋位置按实际手部动作重新排布，运动后披上也不显拘束。</p>
+            <div class="card-foot">
+              <span class="price">¥459</span>
+              <button class="like-btn" type="button" data-like><span class="ico" aria-hidden="true">♡</span><span class="count">214</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=760&q=70" alt="丅een1819 城市通勤系列风衣与直筒裤搭配" loading="lazy">
+            <span class="card-tag">城市通勤</span>
+          </div>
+          <div class="card-body">
+            <h3>轻量长风衣 · 地铁线</h3>
+            <p>防泼水涂层面料，长度刚好盖住膝上，通勤骑行与地铁换乘都不拖沓，内里可加针织叠穿。</p>
+            <div class="card-foot">
+              <span class="price">¥599</span>
+              <button class="like-btn" type="button" data-like><span class="ico" aria-hidden="true">♡</span><span class="count">176</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="date">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=760&q=70" alt="丅een1819 周末约会系列针织开衫与半裙造型" loading="lazy">
+            <span class="card-tag">周末约会</span>
+          </div>
+          <div class="card-body">
+            <h3>柔软针织开衫 · 晚风系列</h3>
+            <p>细支羊毛混纺，手感轻软不扎，随身放进包里也不易起皱，适合傍晚散步与露天电影。</p>
+            <div class="card-foot">
+              <span class="price">¥329</span>
+              <button class="like-btn" type="button" data-like><span class="ico" aria-hidden="true">♡</span><span class="count">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="campus">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=760&q=70" alt="丅een1819 校园日常系列印花短袖与牛仔裤造型" loading="lazy">
+            <span class="card-tag">校园日常</span>
+          </div>
+          <div class="card-body">
+            <h3>手绘印花短袖 · 涂鸦课间</h3>
+            <p>精梳棉平纹，胸前图案来自青年创作者投稿，吸水透气，适合夏日连穿与社团活动。</p>
+            <div class="card-foot">
+              <span class="price">¥159</span>
+              <button class="like-btn" type="button" data-like><span class="ico" aria-hidden="true">♡</span><span class="count">303</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1475180098004-ca77a66827be?auto=format&fit=crop&w=760&q=70" alt="丅een1819 城市通勤系列托特包与休闲裤搭配" loading="lazy">
+            <span class="card-tag">城市通勤</span>
+          </div>
+          <div class="card-body">
+            <h3>大容量托特包 · 日常负载</h3>
+            <p>可放 14 英寸电脑与水杯，肩带加宽减压，内部分区清楚，从早课到兼职都能一包装下。</p>
+            <div class="card-foot">
+              <span class="price">¥219</span>
+              <button class="like-btn" type="button" data-like><span class="ico" aria-hidden="true">♡</span><span class="count">142</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story" id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-eye">Growth Timeline</p>
+        <h2>丅een1819 的成长节点</h2>
+        <p>一个青年品牌如何一点点长成现在这样。下面这些节点，记录丅een1819 与十八九岁人群同行的过程。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-year">2019</div>
+          <div>
+            <h3>首季基础卫衣上线</h3>
+            <p>丅een1819 以三款基础卫衣进入市场，版型根据青年身形反复修正，第一批 300 件在两周内售罄，也让团队确认了「日常耐穿」这条主线。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2021</div>
+          <div>
+            <h3>城市青年空间合作启动</h3>
+            <p>与多地青年文化空间建立合作，把服饰试穿、旧衣改造与小型分享会放在同一个屋檐下，丅een1819 第一次从货架走进真实社交场景。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2023</div>
+          <div>
+            <h3>青年创作者印花计划</h3>
+            <p>面向 18—19 岁创作者开放图案征集，入选作品进入当季成衣。丅een1819 把设计的一部分交给穿它的人，让表达真正发生在衣服上。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2026</div>
+          <div>
+            <h3>1819 青年风格样本计划</h3>
+            <p>丅een1819 启动长期风格记录项目，通过街拍、访谈与穿搭档案，持续观察这一代青年的审美取向，为下一季设计提供真实依据。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="guide" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-eye">Style Notes</p>
+        <h2>青年穿搭与生活方式指南</h2>
+        <p>丅een1819 编辑团队整理的实用内容，围绕十八九岁常见场景，给出可直接照做的搭配与生活建议。</p>
+      </div>
+      <div class="guide-grid">
+        <article class="article">
+          <span class="kicker">搭配方法</span>
+          <h3>三件单品撑起一周校园穿搭</h3>
+          <p>用一件中性色卫衣、一条直筒长裤和一双低帮球鞋做骨架，再靠袜子、帽子和内搭颜色做变化。丅een1819 建议把预算集中在外套与鞋履上，这两处最能决定整体质感。</p>
+          <a href="#styles" class="link">查看对应单品 →</a>
+        </article>
+        <article class="article">
+          <span class="kicker">面料知识</span>
+          <h3>为什么青年衣橱更需要看克重</h3>
+          <p>同样是卫衣，260g 与 380g 的垂坠感和保暖度差别明显。丅een1819 在每件单品页面标注克重与缩水率，帮助第一次独立买衣服的年轻人建立判断标准，减少冲动消费。</p>
+          <a href="#styles" class="link">了解系列参数 →</a>
+        </article>
+        <article class="article">
+          <span class="kicker">城市生活</span>
+          <h3>周末半日城市漫游路线</h3>
+          <p>从旧书店到河堤，再到夜里仍营业的社区球场。丅een1819 推荐用轻便外套与托特包完成半日移动，穿搭要为走路服务，别让衣服限制你想去的地方。</p>
+          <a href="#community" class="link">加入社区讨论 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section class="community" id="community">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-eye">Youth Community</p>
+        <h2>丅een1819 青年社区</h2>
+        <p>真实穿着者的反馈，是丅een1819 下一季设计的起点。以下内容来自社区成员的公开分享。</p>
+      </div>
+      <div class="comm-grid">
+        <div class="comm-list">
+          <div class="comment">
+            <div class="comment-head">
+              <span class="avatar" aria-hidden="true">林</span>
+              <b>林一舟</b>
+              <span>校园日常</span>
+            </div>
+            <p>卫衣的落肩位置刚好，不会显得肩膀塌。我 178 穿 M 码，里面加一件长袖也不紧。</p>
+            <div class="comment-more">洗了三次没有明显变形，领口也没有松。对第一次自己买衣服的人来说，这种稳定的版型比花样重要得多，丅een1819 在这点上做得挺踏实。</div>
+            <button class="expand-btn" type="button" data-expand>展开全文</button>
+          </div>
+          <div class="comment">
+            <div class="comment-head">
+              <span class="avatar" aria-hidden="true">周</span>
+              <b>周屿</b>
+              <span>街头运动</span>
+            </div>
+            <p>工装夹克的口袋深度是真的能装，手机钥匙一起放也不会鼓包，打球前后穿都合适。</p>
+            <div class="comment-more">面料有点分量但不闷，袖口做了收口，骑车的时候不会灌风。颜色比图片更耐看，配黑色和灰色裤子都不出错。</div>
+            <button class="expand-btn" type="button" data-expand>展开全文</button>
+          </div>
+          <div class="comment">
+            <div class="comment-head">
+              <span class="avatar" aria-hidden="true">许</span>
+              <b>许知遥</b>
+              <span>周末约会</span>
+            </div>
+            <p>针织开衫很轻，放在包里一天也没皱，傍晚降温的时候刚好派上用场。</p>
+            <div class="comment-more">颜色是很柔和的低饱和调子，拍照不抢镜。希望丅een1819 之后多出几个长度版本，小个子穿可以再短一点点。</div>
+            <button class="expand-btn" type="button" data-expand>展开全文</button>
+          </div>
+        </div>
+        <aside class="comm-side">
+          <h3>分享你的 1819 时刻</h3>
+          <p>穿搭照片、城市路线、旧衣改造记录，都欢迎投稿。被选中的内容会出现在丅een1819 的社区栏目与季度刊物中。</p>
+          <div class="share-row">
+            <button class="btn btn-primary" type="button" id="copyLink">复制社区链接</button>
+            <button class="btn btn-accent" type="button" id="shareBtn">分享给朋友</button>
+          </div>
+          <p style="font-size:.82rem;opacity:.85">社区内容每周三、周六更新，订阅后可第一时间收到通知。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-eye">FAQ</p>
+        <h2>关于丅een1819 的常见问题</h2>
+        <p>第一次购买前最常被问到的几件事，集中在这里回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">丅een1819 的尺码偏大还是偏小？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">整体按宽松廓形设计，常规身形建议选平时尺码；喜欢贴身穿着的可以小一码。每件单品详情都标注了模特身高体重与穿着尺码，方便对照。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">面料会缩水或掉色吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">丅een1819 所有棉质单品出厂前完成预缩处理，正常冷水洗涤缩水率控制在 3% 以内。深色款式首次建议单独洗涤，避免与浅色衣物混洗。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">青年创作者印花计划如何参与？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">每年春季与秋季各开放一次征集，18—19 岁创作者可通过社区投稿入口提交原创图案。入选作品将进入当季成衣，并获得署名与销售分成。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线下可以试穿吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">丅een1819 与多座城市的青年文化空间合作设置试穿点，具体地址会在社区栏目公布。部分空间还提供旧衣改造与搭配咨询。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">售后与换货政策是怎样的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">签收后 15 天内，未经穿着洗涤且吊牌完整的商品可申请换货。质量问题由丅een1819 承担往返运费，具体流程可在订单页发起。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section class="subscribe" id="subscribe">
+    <div class="wrap subscribe-inner">
+      <div>
+        <h2>订阅丅een1819 青年动态</h2>
+        <p>每月一封邮件，包含新品上线、风格样本与社区活动信息。不频繁打扰，随时可退订。</p>
+      </div>
+      <div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label class="sr-only" for="emailInput">邮箱地址</label>
+          <input type="email" id="emailInput" placeholder="输入你的邮箱地址" autocomplete="email" required>
+          <button type="submit" class="btn btn-accent">立即订阅</button>
+        </form>
+        <p class="sub-note">订阅即表示同意接收丅een1819 品牌邮件，我们不会向第三方提供你的信息。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="dot" aria-hidden="true"></span>丅een1819</div>
+        <p>面向 18—19 岁青年的潮流服饰与生活方式品牌。以日常为尺度，做耐穿、有表达力的衣服，陪伴年轻人完成自我风格的建立。</p>
+      </div>
+      <div>
+        <h4>品牌</h4>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#story">成长节点</a></li>
+          <li><a href="#styles">风格系列</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#guide">穿搭指南</a></li>
+          <li><a href="#community">青年社区</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="#subscribe">订阅动态</a></li>
+          <li><a href="#community">社区投稿</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 丅een1819 青年潮流生活品牌 · 保留所有权利</span>
+      <span>本页内容围绕丅een1819 品牌与 1819 青年生活方式展开</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "丅een1819",
+  "alternateName": "Teen1819",
+  "description": "面向18至19岁青年的潮流服饰与生活方式品牌，提供校园日常、街头运动、城市通勤与周末约会等场景的风格系列。",
+  "url": "https://www.teen1819.example/",
+  "slogan": "把十八九岁的锐气穿在身上",
+  "foundingDate": "2019",
+  "areaServed": "CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "丅een1819 品牌官网",
+  "url": "https://www.teen1819.example/",
+  "inLanguage": "zh-CN",
+  "publisher": {"@type": "Brand", "name": "丅een1819"}
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMobile = document.getElementById('navMobile');
+  navToggle.addEventListener('click', function(){
+    var open = navMobile.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navMobile.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navMobile.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = document.querySelectorAll('#styleGrid .card');
+  var grid = document.getElementById('styleGrid');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      var tip = grid.querySelector('.empty-tip');
+      if(shown === 0){
+        if(!tip){
+          tip = document.createElement('p');
+          tip.className = 'empty-tip';
+          tip.textContent = '该标签下暂无单品，换个风格看看？';
+          grid.appendChild(tip);
+        }
+      } else if(tip){
+        tip.remove();
+      }
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var ico = btn.querySelector('.ico');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? (n + 1) : (n - 1);
+      ico.textContent = liked ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked){ showToast('已加入喜欢，感谢支持'); }
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('[data-expand]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var more = btn.parentNode.querySelector('.comment-more');
+      if(!more) return;
+      var open = more.classList.toggle('open');
+      btn.textContent = open ? '收起' : '展开全文';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentNode;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var link = window.location.href;
+      function done(){ showToast('社区链接已复制'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('社区链接：' + link);
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({
+          title: '丅een1819 青年社区',
+          text: '来看看 1819 青年的真实穿搭分享',
+          url: window.location.href
+        }).catch(function(){});
+      } else {
+        showToast('长按复制地址栏链接，分享给朋友');
+      }
+    });
+  }
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var input = document.getElementById('emailInput');
+      var val = (input.value || '').trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+      if(!ok){
+        showToast('请输入有效的邮箱地址');
+        input.focus();
+        return;
+      }
+      showToast('订阅成功，欢迎加入丅een1819 青年动态');
+      input.value = '';
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 460){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
